@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NOIR BARBER</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,.9);
+    z-index:1000;
+    border-bottom:1px solid #252525;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.logo span{
+    color:#c9a227;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:14px;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:120px 7% 60px;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:650px;
+}
+
+.small-title{
+    color:#c9a227;
+    letter-spacing:4px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-size:clamp(45px,8vw,85px);
+    line-height:.95;
+    margin-bottom:25px;
+}
+
+.hero p{
+    color:#ccc;
+    font-size:18px;
+    line-height:1.6;
+    max-width:550px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 25px;
+    background:#c9a227;
+    color:#111;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+section{
+    padding:90px 7%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title span{
+    color:#c9a227;
+    letter-spacing:3px;
+    font-size:13px;
+}
+
+.section-title h2{
+    font-size:40px;
+    margin-top:10px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#151515;
+    border:1px solid #292929;
+    padding:30px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#c9a227;
+}
+
+.card h3{
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+.card p{
+    color:#aaa;
+    line-height:1.6;
+}
+
+.price{
+    margin-top:20px;
+    color:#c9a227;
+    font-size:21px;
+    font-weight:bold;
+}
+
+.about{
+    background:#111;
+}
+
+.about-box{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.about-box p{
+    color:#bbb;
+    line-height:1.9;
+    font-size:17px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.info-box{
+    background:#151515;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.info-box h3{
+    color:#c9a227;
+    margin-bottom:15px;
+}
+
+.info-box p{
+    color:#bbb;
+    line-height:1.7;
+}
+
+.contact{
+    text-align:center;
+    background:#151515;
+}
+
+.contact p{
+    color:#bbb;
+    margin-top:15px;
+}
+
+footer{
+    padding:30px;
+    text-align:center;
+    color:#777;
+    border-top:1px solid #222;
+}
+
+@media(max-width:650px){
+
+    nav{
+        padding:15px 5%;
+    }
+
+    nav .links{
+        display:none;
+    }
+
+    section{
+        padding:70px 5%;
+    }
+
+    .hero{
+        padding-left:5%;
+        padding-right:5%;
+    }
+
+    .hero h1{
+        font-size:52px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">NOIR <span>BARBER</span></div>
+
+    <div class="links">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#iletisim">İletişim</a>
+    </div>
+</nav>
+
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            PREMIUM BARBER SHOP
+        </div>
+
+        <h1>
+            TARZINI<br>
+            YENİLE.
+        </h1>
+
+        <p>
+            Modern saç kesimleri, profesyonel sakal tasarımı
+            ve kişisel bakım deneyimi.
+        </p>
+
+        <a class="btn" href="#iletisim">
+            RANDEVU AL
+        </a>
+
+    </div>
+
+</section>
+
+
+<section id="hizmetler">
+
+    <div class="section-title">
+        <span>HİZMETLERİMİZ</span>
+        <h2>Size Özel Bakım</h2>
+    </div>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Saç Kesimi</h3>
+            <p>
+                Modern ve klasik saç modelleri.
+                Yüz şeklinize uygun profesyonel kesim.
+            </p>
+            <div class="price">250 TL</div>
+        </div>
+
+        <div class="card">
+            <h3>Saç + Sakal</h3>
+            <p>
+                Saç kesimi ve profesyonel sakal tasarımı
+                ile komple bakım.
+            </p>
+            <div class="price">350 TL</div>
+        </div>
+
+        <div class="card">
+            <h3>Sakal Tasarımı</h3>
+            <p>
+                Yüz şeklinize uygun sakal kesimi ve şekillendirme.
+            </p>
+            <div class="price">150 TL</div>
+        </div>
+
+        <div class="card">
+            <h3>Çocuk Kesimi</h3>
+            <p>
+                Çocuklara özel rahat ve modern saç kesimi.
+            </p>
+            <div class="price">200 TL</div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="hakkimizda" class="about">
+
+    <div class="section-title">
+        <span>BİZ KİMİZ?</span>
+        <h2>NOIR BARBER</h2>
+    </div>
+
+    <div class="about-box">
+
+        <p>
+            NOIR BARBER olarak müşterilerimize sadece saç kesimi
+            değil, kendilerini iyi hissedecekleri özel bir bakım
+            deneyimi sunuyoruz.
+
+            Profesyonel ekibimiz ve modern hizmet anlayışımızla
+            tarzınızı birlikte oluşturuyoruz.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section id="galeri">
+
+    <div class="section-title">
+        <span>GALERİ</span>
+        <h2>Çalışmalarımız</h2>
+    </div>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=700&q=80">
+
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=80">
+
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80">
+
+        <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=700&q=80">
+
+    </div>
+
+</section>
+
+
+<section>
+
+    <div class="section-title">
+        <span>BİZİ BULUN</span>
+        <h2>Çalışma Saatleri</h2>
+    </div>
+
+    <div class="info">
+
+        <div class="info-box">
+            <h3>📍 Adres</h3>
+            <p>
+                Batman Merkez<br>
+                Örnek Mahallesi
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>🕐 Çalışma Saatleri</h3>
+            <p>
+                Pazartesi - Cumartesi<br>
+                09:00 - 21:00
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>📞 Telefon</h3>
+            <p>
+                0555 555 55 55
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="iletisim" class="contact">
+
+    <div class="section-title">
+        <span>İLETİŞİM</span>
+        <h2>Randevunuzu Oluşturun</h2>
+    </div>
+
+    <p>
+        Randevu ve bilgi için bize ulaşabilirsiniz.
+    </p>
+
+    <a class="btn" href="tel:05555555555">
+        ŞİMDİ ARA
+    </a>
+
+</section>
+
+
+<footer>
+
+    © 2026 NOIR BARBER — Tüm hakları saklıdır.
+
+</footer>
+
+</body>
+  </html>
